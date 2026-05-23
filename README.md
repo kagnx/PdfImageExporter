@@ -48,7 +48,7 @@ Uygulama tamamen **Self-Contained (Bağımsız)** olarak paketlenmiştir. Kullan
 ## 👨‍💻 Geliştirici
 
 - **Oğuz Kaan** - *Yüksek Kaldırım Ustası*
-- GitHub: [@OguzKaan](https://github.com)
+- GitHub: [@kagnx](https://github.com)
 
 ---
 
